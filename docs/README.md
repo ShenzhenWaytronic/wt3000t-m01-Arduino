@@ -10,7 +10,7 @@ This page helps you quickly select the appropriate model from the TTS Voice Synt
 | WT3000T3-42N | UART | DAC | WT3000T-M02 V1.00 | **Chinese and English** synthesis playback, built-in 9 fixed sounds, speaker change supported during synthesis playback, provides 6 voices (2 male, 3 female, 1 sound effect), default encoding format GB2312, supports synthesis tags, **supports simulated USB disk, drive letter size is 142KB** |
 
 This repository is the dedicated SDK for **WT3000T-M01**.
-- Driver library and examples: <https://gitee.com/shenzhenweichuangzhiyindianzi/wt-serial>
+- Driver library and examples: <https://github.com/ShenzhenWaytronic/WT-serial>
 - Service WeChat: **WT18988785945** (please note the chip model when adding)
 
 ---
